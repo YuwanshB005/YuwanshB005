@@ -108,20 +108,6 @@ https://github.com/YuwanshB005/StoreHUB
 
 ---
 
-## 💰 razor · recovery
-
-A bounded recovery agent for Razorpay that watches payment events, diagnoses at-risk transactions, and proves recovery lift against a held-out control group. Built for the **Razorpay AI Buildathon — Track 03: AI Revenue Recovery**.
-
-### Tech
-
-`Next.js` • `Drizzle` • `Razorpay API` • `Policy-driven Agent`
-
-🔗 **Repository**
-
-https://github.com/YuwanshB005/razor-recovery
-
----
-
 # 🏆 Achievements
 
 🥇 Software Engineering Intern @ Uber
