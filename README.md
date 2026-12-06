@@ -23,17 +23,18 @@ Software Engineer • Full-Stack Developer • Competitive Programmer
 
 # 👨‍💻 About Me
 
-🎓 **B.Tech in Computer Science and Engineering** @ IIIT Lucknow (**CGPA: 8.89/10**, 2023 – 2027)
+🎓 **B.Tech in Computer Science and Engineering** @ IIIT Lucknow (**CGPA: 8.9/10**, 2023 – 2027)
 
-💼 **Software Engineering Intern @ Uber** — Supplier Access & Platform
+💼 **Software Engineering Intern @ Uber** — Supplier Access & Platform (May – July 2026)
 
-🚀 Passionate about full-stack systems, developer platforms, and applied ML.
+🚀 Passionate about full-stack systems, developer platforms, and applied AI.
 
 💡 Interested in
 
 - Backend & Platform Engineering
 - Full-Stack Web Development
 - Competitive Programming
+- Generative AI (LLMs, RAG)
 - Machine Learning / NLP
 - Developer Tooling
 
@@ -46,14 +47,16 @@ Software Engineer • Full-Stack Developer • Competitive Programmer
 - 🌍 Global Rank **688 / 14,000** — Codeforces Round 1012 (Div. 2)
 - 🌍 Global Rank **290 / 23,000** — Codeforces Round 1026 (Div. 3)
 - 🌍 Global Rank **859** — Meta Hacker Cup
-- 🥇 1st Prize, ML Track — **HackOFiesta v5** (350 teams, powered by BizThon)
-- 🥇 Winner, **Code N Complete** — IIT Kanpur, TechKriti
+- 🥇 1st Prize, ML Track — **HackOFiesta v5** (350 teams, powered by BizThon), 2024
+- 🥇 Winner, **Code N Complete** — IIT Kanpur, TechKriti, 2025
 
 ---
 
 # 💼 Experience
 
 ## 🚀 Software Engineering Intern • Uber — Supplier Access & Platform
+
+*May 2026 – July 2026*
 
 **Tech Stack**
 
@@ -62,17 +65,56 @@ React • Playwright • M3 / uMonitor • Cadence • Jira API
 ### What I worked on
 
 - Led the full-stack domain migration of Supplier Portal to Fleet Hub, cutting 4 routing hops per request across DNS, Pathfinder, edge-gateway, and auth layers; coordinated rollout across 10+ teams impacting 79K+ weekly active suppliers.
-- Built **Wisdom**, a self-serve in-app bug reporter that auto-captures console logs, network activity, and screenshots into Jira tickets — cut bug triage time from 6.5 days to under 24 hours.
-- Implemented **HIF Cohort Segmentation**: 30+ dedicated alerts for high-influence fleets, fixed child-org tier misclassification, and built a Cadence workflow for bulk CSV-based fleet-tier updates.
+- Built **Wisdom**, a self-serve in-app bug reporter that auto-captures console logs, network activity, and screenshots into Jira tickets — cut bug triage time from 6.5 days to under 24 hours and added actionable context to 50% of reports.
+- Implemented **high-influence fleet (HIF) cohort segmentation**: 30+ dedicated alerts for HIFs, fixed child-org tier misclassification, and built a Cadence workflow for bulk CSV-based fleet-tier updates.
 - Improved Driver Portal reliability with Playwright integration tests covering 80% of core flows, plus client-side error tracking and uMonitor alerting.
 
 ---
 
 # 🚀 Featured Projects
 
+## 🏛️ Jansunwai (जनसुनवाई) — March 2026
+
+AI grievance platform: citizens describe a problem once and AI files it with the right government department. Officers resolve cases with answers grounded in the official rules.
+
+### Tech
+
+`React` • `Express` • `Node.js` • `MongoDB Atlas Vector Search` • `Gemini API` • `RAG`
+
+### Highlights
+
+- 🤖 Gemini classifies and routes each grievance from text, images, PDFs or Hindi voice notes
+- 📚 RAG pipeline over 517 official rulebook passages, with answers linked to the exact page
+- ✅ Routed 40 of 40 test complaints correctly, backed by 112 automated tests
+- 👥 Separate citizen and officer dashboards
+
+🔗 **Live demo:** https://jansunwai-citizen.vercel.app
+
+🔗 **Repository:** https://github.com/YuwanshB005/jansunwAI
+
+---
+
+## 🧩 StoreHUBX — December 2025
+
+Publish UI components straight from GitHub and get a live, interactive preview of every version. Push a commit and the next version builds on its own.
+
+### Tech
+
+`Go (Fiber)` • `Next.js` • `Redis` • `MongoDB` • `Docker` • `S3`
+
+### Highlights
+
+- 🐳 Every build runs in a throwaway Docker sandbox with no access to server secrets
+- 🔁 Redis Streams build queue with leases and fencing tokens, so a crashed worker never overwrites newer work
+- ⚡ 50 concurrent pushes produce 50 versions with zero errors
+
+🔗 **Repository:** https://github.com/YuwanshB005/StoreHUBX
+
+---
+
 ## 🚕 Portfolio
 
-My personal site, built as a scroll-driven car ride through my work: Uber, contests, projects, education and a timeline.
+My personal site, built as a scroll-driven car ride through eight stops: Uber, contests, both projects with demo videos, education and a timeline.
 
 ### Tech
 
@@ -84,54 +126,13 @@ My personal site, built as a scroll-driven car ride through my work: Uber, conte
 
 ---
 
-## 🩺 Jansunw AI
-
-AI-assisted grievance management system with multi-user processing and admin oversight.
-
-### Tech
-
-`MERN` • `AssemblyAI` • `AI-Assisted Development`
-
-### Highlights
-
-- 🤖 90% accuracy in PDF data extraction
-- 🗣️ 85% accuracy in Hindi voice-to-text transcription
-- 📊 92% F1-score in grievance classification
-- 🎨 Responsive React UI styled with Tailwind
-
-🔗 **Repository**
-
-https://github.com/YuwanshB005/jansunwAI
-
----
-
-## 🧩 StoreHUB
-
-Collaborative platform for developers to share, discover, and integrate reusable code components.
-
-### Tech
-
-`Next.js` • `Go (Fiber)` • `MongoDB` • `TypeScript`
-
-### Highlights
-
-- Scalable Go backend built for concurrent requests & real-time data
-- GitHub Actions-powered CI/CD
-- Component registry for reusable frontend pieces
-
-🔗 **Repository**
-
-https://github.com/YuwanshB005/StoreHUB
-
----
-
 # 🏆 Achievements
 
 🥇 Software Engineering Intern @ Uber
 
-🥇 1st Prize, ML Track — HackOFiesta v5 (350 teams)
+🥇 1st Prize, ML Track — HackOFiesta v5 (350 teams), 2024
 
-🥇 Winner, Code N Complete — IIT Kanpur TechKriti
+🥇 Winner, Code N Complete — IIT Kanpur TechKriti, 2025
 
 🥇 Codeforces Expert (1627)
 
@@ -173,6 +174,19 @@ https://github.com/YuwanshB005/StoreHUB
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
+
+---
+
+### Generative AI
+
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-1F3A5F?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector_Search-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-555555?style=for-the-badge)
 
 ---
 
@@ -182,8 +196,6 @@ https://github.com/YuwanshB005/StoreHUB
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
 
 ---
 
@@ -193,6 +205,7 @@ https://github.com/YuwanshB005/StoreHUB
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ---
 
