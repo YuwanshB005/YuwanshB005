@@ -5,6 +5,9 @@ Software Engineer • Full-Stack Developer • Competitive Programmer
 </h3>
 
 <p align="center">
+  <a href="https://yuwansh-bansal-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-yuwansh--bansal--portfolio.vercel.app-1F3A5F?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
   <a href="https://linkedin.com/in/yuwansh-bansal">
     <img src="https://img.shields.io/badge/LinkedIn-Yuwansh_Bansal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -38,7 +41,7 @@ Software Engineer • Full-Stack Developer • Competitive Programmer
 
 - 🔥 Solved **1200+ algorithmic & data-structure** problems across platforms
 - ⭐ **Codeforces Expert** (Max Rating: **1627**)
-- ⭐ **CodeChef 4★** (Max Rating: **1852**)
+- ⭐ **CodeChef 4★** (Max Rating: **1904**)
 - ⭐ **500+ problems** solved on LeetCode
 - 🌍 Global Rank **688 / 14,000** — Codeforces Round 1012 (Div. 2)
 - 🌍 Global Rank **290 / 23,000** — Codeforces Round 1026 (Div. 3)
@@ -66,6 +69,20 @@ React • Playwright • M3 / uMonitor • Cadence • Jira API
 ---
 
 # 🚀 Featured Projects
+
+## 🚕 Portfolio
+
+My personal site, built as a scroll-driven car ride through my work: Uber, contests, projects, education and a timeline.
+
+### Tech
+
+`HTML/CSS/JS` • `GSAP (ScrollTrigger, Draggable)` • `Vercel`
+
+🔗 **Live:** https://yuwansh-bansal-portfolio.vercel.app
+
+🔗 **Repository:** https://github.com/YuwanshB005/yuwansh-bansal-portfolio
+
+---
 
 ## 🩺 Jansunw AI
 
@@ -118,7 +135,7 @@ https://github.com/YuwanshB005/StoreHUB
 
 🥇 Codeforces Expert (1627)
 
-🥇 CodeChef 4★ (1852)
+🥇 CodeChef 4★ (1904)
 
 🥇 500+ Problems Solved — LeetCode
 
@@ -186,7 +203,7 @@ https://github.com/YuwanshB005/StoreHUB
     <img src="https://img.shields.io/badge/Codeforces-Expert_1627-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
   <a href="https://www.codechef.com/users/speedoflight">
-    <img src="https://img.shields.io/badge/CodeChef-4★_1852-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CodeChef-4★_1904-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
   </a>
   <a href="https://leetcode.com/u/YuwanshB2/">
     <img src="https://img.shields.io/badge/LeetCode-500+_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
